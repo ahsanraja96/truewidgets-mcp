@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.truewidgets/mcp",
+  "title": "Truewidgets",
+  "description": "Make, preview and restyle your website's review widgets, get their code and see how they're doing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.truewidgets.com/mcp",
+  "icons": [
+    {
+      "src": "https://www.truewidgets.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.truewidgets.com/mcp"
+    }
+  ]
+}
