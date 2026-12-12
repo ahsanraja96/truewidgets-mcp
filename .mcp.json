@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "truewidgets": {
+      "type": "http",
+      "url": "https://app.truewidgets.com/mcp"
+    }
+  }
+}
